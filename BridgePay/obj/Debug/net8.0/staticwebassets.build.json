@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "MjOgvldwnmY3tTcRChXs9RYJsa8JxhONjRIsNC04ITA=",
+  "Source": "BridgePay.API",
+  "BasePath": "_content/BridgePay.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

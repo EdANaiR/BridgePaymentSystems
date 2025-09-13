@@ -1,0 +1,11 @@
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\bin\Debug\net8.0\BridgePay.Core.deps.json
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\bin\Debug\net8.0\BridgePay.Core.dll
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\bin\Debug\net8.0\BridgePay.Core.pdb
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\obj\Debug\net8.0\BridgePay.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\obj\Debug\net8.0\BridgePay.Core.AssemblyInfoInputs.cache
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\obj\Debug\net8.0\BridgePay.Core.AssemblyInfo.cs
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\obj\Debug\net8.0\BridgePay.Core.csproj.CoreCompileInputs.cache
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\obj\Debug\net8.0\BridgePay.Core.dll
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\obj\Debug\net8.0\refint\BridgePay.Core.dll
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\obj\Debug\net8.0\BridgePay.Core.pdb
+C:\Users\pc\OneDrive\Masaüstü\BridgePay\BridgePay\BridgePay.Core\obj\Debug\net8.0\ref\BridgePay.Core.dll

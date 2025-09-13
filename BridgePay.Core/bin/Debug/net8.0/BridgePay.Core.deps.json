@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BridgePay.Core/1.0.0": {
+        "runtime": {
+          "BridgePay.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BridgePay.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

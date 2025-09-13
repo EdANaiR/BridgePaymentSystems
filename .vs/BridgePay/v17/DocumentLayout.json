@@ -1,0 +1,619 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.dataaccess\\repositories\\concrete\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|solutionrelative:bridgepay.dataaccess\\repositories\\concrete\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C510164-5B9E-441E-A012-145A26F41FF8}|BridgePay.Business\\BridgePay.Business.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.business\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C510164-5B9E-441E-A012-145A26F41FF8}|BridgePay.Business\\BridgePay.Business.csproj|solutionrelative:bridgepay.business\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.dataaccess\\repositories\\abstract\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|solutionrelative:bridgepay.dataaccess\\repositories\\abstract\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8DB26BF-71AB-44F1-9D97-1FDF7842E1F0}|BridgePay\\BridgePay.API.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8DB26BF-71AB-44F1-9D97-1FDF7842E1F0}|BridgePay\\BridgePay.API.csproj|solutionrelative:bridgepay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.dataaccess\\repositories\\abstract\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|solutionrelative:bridgepay.dataaccess\\repositories\\abstract\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\vehicle\\vehicledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\vehicle\\vehicledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\vehicle\\vehiclecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\vehicle\\vehiclecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\user\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\user\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\user\\userlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\user\\userlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\user\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\user\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\tag\\tagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\tag\\tagdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\tag\\tagcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\tag\\tagcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\payment\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\payment\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\payment\\paymentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\payment\\paymentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\crossing\\crossingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\crossing\\crossingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\crossing\\crossingcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\crossing\\crossingcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\common\\paginatedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\common\\paginatedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\common\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\common\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\bridge\\bridgepricedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\bridge\\bridgepricedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\bridge\\bridgedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\bridge\\bridgedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\dtos\\auth\\authdtoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\dtos\\auth\\authdtoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\concrete\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\concrete\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\concrete\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\concrete\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\concrete\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\concrete\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\concrete\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\concrete\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\concrete\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\concrete\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\concrete\\crossing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\concrete\\crossing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\concrete\\bridgeprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\concrete\\bridgeprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\concrete\\bridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\concrete\\bridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.dataaccess\\context\\bridpaydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|solutionrelative:bridgepay.dataaccess\\context\\bridpaydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8DB26BF-71AB-44F1-9D97-1FDF7842E1F0}|BridgePay\\BridgePay.API.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E8DB26BF-71AB-44F1-9D97-1FDF7842E1F0}|BridgePay\\BridgePay.API.csproj|solutionrelative:bridgepay\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.entities\\abstract\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB929BB2-F122-4F1D-B8E7-0A95475A6DD2}|BridgePay.Entities\\BridgePay.Entities.csproj|solutionrelative:bridgepay.entities\\abstract\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|c:\\users\\pc\\onedrive\\masa\u00FCst\u00FC\\bridgepay\\bridgepay\\bridgepay.dataaccess\\migrations\\20250910141909_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD54C369-7BF9-4CDC-BFEC-17766571FA3F}|BridgePay.DataAccess\\BridgePay.DataAccess.csproj|solutionrelative:bridgepay.dataaccess\\migrations\\20250910141909_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 437,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Repositories\\Concrete\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "BridgePay.DataAccess\\Repositories\\Concrete\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Repositories\\Concrete\\GenericRepository.cs",
+              "RelativeToolTip": "BridgePay.DataAccess\\Repositories\\Concrete\\GenericRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T19:12:00.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Repositories\\Abstract\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "BridgePay.DataAccess\\Repositories\\Abstract\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Repositories\\Abstract\\IGenericRepository.cs",
+              "RelativeToolTip": "BridgePay.DataAccess\\Repositories\\Abstract\\IGenericRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T19:03:57.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserListDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\User\\UserListDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\User\\UserListDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\User\\UserListDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\User\\UserListDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:57:18.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\User\\UserUpdateDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\User\\UserUpdateDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\User\\UserUpdateDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\User\\UserUpdateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:57:51.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Business\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "BridgePay.Business\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Business\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "BridgePay.Business\\Mappings\\MappingProfile.cs",
+              "ViewState": "AQIAAHUAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:23:02.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay\\Program.cs",
+              "RelativeDocumentMoniker": "BridgePay\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay\\Program.cs",
+              "RelativeToolTip": "BridgePay\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:20:09.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\User\\UserDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\User\\UserDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\User\\UserDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\User\\UserDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:56:13.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TagDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Tag\\TagDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Tag\\TagDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Tag\\TagDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Tag\\TagDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:02:16.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VehicleCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Vehicle\\VehicleCreateDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Vehicle\\VehicleCreateDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Vehicle\\VehicleCreateDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Vehicle\\VehicleCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:59:19.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VehicleDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Vehicle\\VehicleDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Vehicle\\VehicleDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Vehicle\\VehicleDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Vehicle\\VehicleDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:58:34.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Repositories\\Abstract\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "BridgePay.DataAccess\\Repositories\\Abstract\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Repositories\\Abstract\\IUserRepository.cs",
+              "RelativeToolTip": "BridgePay.DataAccess\\Repositories\\Abstract\\IUserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T20:56:44.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TagCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Tag\\TagCreateDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Tag\\TagCreateDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Tag\\TagCreateDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Tag\\TagCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:02:53.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Payment\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Payment\\PaymentDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Payment\\PaymentDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Payment\\PaymentDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:05:03.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymentCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Payment\\PaymentCreateDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Payment\\PaymentCreateDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Payment\\PaymentCreateDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Payment\\PaymentCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:05:32.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CrossingDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Crossing\\CrossingDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Crossing\\CrossingDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Crossing\\CrossingDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Crossing\\CrossingDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:03:39.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CrossingCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Crossing\\CrossingCreateDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Crossing\\CrossingCreateDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Crossing\\CrossingCreateDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Crossing\\CrossingCreateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:04:18.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PaginatedResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Common\\PaginatedResultDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Common\\PaginatedResultDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Common\\PaginatedResultDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Common\\PaginatedResultDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:08:59.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApiResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Common\\ApiResponseDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Common\\ApiResponseDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Common\\ApiResponseDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Common\\ApiResponseDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:08:01.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BridgePriceDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Bridge\\BridgePriceDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Bridge\\BridgePriceDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Bridge\\BridgePriceDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Bridge\\BridgePriceDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:06:51.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BridgeDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Bridge\\BridgeDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Bridge\\BridgeDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Bridge\\BridgeDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Bridge\\BridgeDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:06:19.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:53:49.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:53:38.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthDtoResponse.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Auth\\AuthDtoResponse.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\DTOs\\Auth\\AuthDtoResponse.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\DTOs\\Auth\\AuthDtoResponse.cs",
+              "RelativeToolTip": "BridgePay.Entities\\DTOs\\Auth\\AuthDtoResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:55:30.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Vehicle.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Concrete\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Vehicle.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Concrete\\Vehicle.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAQwDEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:34:12.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\User.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Concrete\\User.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\User.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Concrete\\User.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAQwDEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:33:49.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Transaction.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Concrete\\Transaction.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Transaction.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Concrete\\Transaction.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAQwB4AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:39:50.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Tag.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Concrete\\Tag.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Tag.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Concrete\\Tag.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:39:00.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Payment.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Concrete\\Payment.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Payment.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Concrete\\Payment.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAQwDMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:39:11.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Crossing.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Crossing.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Concrete\\Crossing.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Crossing.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Concrete\\Crossing.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:40:51.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BridgePrice.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\BridgePrice.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Concrete\\BridgePrice.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\BridgePrice.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Concrete\\BridgePrice.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:44:44.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Bridge.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Bridge.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Concrete\\Bridge.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Concrete\\Bridge.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Concrete\\Bridge.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:41:39.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20250910141909_Initial Migration.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Migrations\\20250910141909_Initial Migration.cs",
+              "RelativeDocumentMoniker": "BridgePay.DataAccess\\Migrations\\20250910141909_Initial Migration.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Migrations\\20250910141909_Initial Migration.cs",
+              "RelativeToolTip": "BridgePay.DataAccess\\Migrations\\20250910141909_Initial Migration.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T14:19:09.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BridPayDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Context\\BridPayDbContext.cs",
+              "RelativeDocumentMoniker": "BridgePay.DataAccess\\Context\\BridPayDbContext.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.DataAccess\\Context\\BridPayDbContext.cs",
+              "RelativeToolTip": "BridgePay.DataAccess\\Context\\BridPayDbContext.cs",
+              "ViewState": "AQIAAMsAAAAAAAAAAAAowOcAAADDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:11:11.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay\\appsettings.json",
+              "RelativeDocumentMoniker": "BridgePay\\appsettings.json",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay\\appsettings.json",
+              "RelativeToolTip": "BridgePay\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T14:21:34.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Abstract\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "BridgePay.Entities\\Abstract\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Masa\u00FCst\u00FC\\BridgePay\\BridgePay\\BridgePay.Entities\\Abstract\\BaseEntity.cs",
+              "RelativeToolTip": "BridgePay.Entities\\Abstract\\BaseEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:36:25.816Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
